@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "angularjs": {
+      "source": "testdino-hq/google-styleguides-skills",
+      "commit": "8674a2a2186a02f86852e061f6166a500ae30f7c",
+      "sourceType": "github",
+      "skillPath": "angularjs/SKILL.md",
+      "computedHash": "3915d27485680de8ac346988fe3890f724d488959b347fbe153388fa8074c55b"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c"
+    }
+  }
+}
