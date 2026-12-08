@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # JobMatch — Iterative Project 2
 
 JobMatch is an iterative full-stack project built as a two-tier job portal: an ASP.NET Core REST API backed by SQL Server, and an Angular single-page application that consumes it. It models the complete hiring lifecycle for three roles — candidates create profiles with skills, education and experience; employers manage companies and job postings; and admins verify companies. The project brings together JWT authentication and role-based authorization, EF Core persistence with migrations, skill-based matching, résumé file storage, saved jobs, in-app notifications, and a background email worker, making it a practical example of a modern client–server application.
@@ -296,6 +295,4 @@ Formatting is handled by Prettier (`.prettierrc`, 100-column width, single quote
 - `frontend/AGENTS.md` and `frontend/DESIGN.md` are empty placeholders; agent skill references live in `frontend/.agents/skills/`.
 - This root `README.md` is the only project README; it documents both applications in dedicated sections.
 =======
-# JobMatch-Job-Portal-and-Recruitment-Management-System
-A full-stack job portal connecting job seekers and employers, built with ASP.NET Core Web API, Angular, Entity Framework Core, and SQL Server.
->>>>>>> 2d7e0eb416fce2b8c11730a38861c3ec95c03d6e
+
